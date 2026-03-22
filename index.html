@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#303030",
+              "surface": "#131313",
+              "surface-container-highest": "#353535",
+              "on-secondary-fixed-variant": "#474747",
+              "secondary-container": "#474747",
+              "on-tertiary": "#003737",
+              "error-container": "#93000a",
+              "outline": "#ac8888",
+              "tertiary-fixed": "#95f2f1",
+              "on-error": "#690005",
+              "primary-fixed-dim": "#ffb3b3",
+              "tertiary-container": "#007d7d",
+              "inverse-primary": "#bf0030",
+              "inverse-surface": "#e5e2e1",
+              "surface-variant": "#353535",
+              "outline-variant": "#5c3f3f",
+              "secondary-fixed": "#e4e2e1",
+              "on-primary-container": "#fff1f0",
+              "on-surface-variant": "#e6bdbc",
+              "surface-container-low": "#1b1c1c",
+              "secondary-fixed-dim": "#c8c6c6",
+              "on-primary-fixed": "#40000a",
+              "on-tertiary-container": "#c9fffe",
+              "surface-tint": "#ffb3b3",
+              "primary": "#ffb3b3",
+              "inverse-on-surface": "#303030",
+              "on-surface": "#e5e2e1",
+              "on-primary-fixed-variant": "#920022",
+              "on-primary": "#680015",
+              "primary-fixed": "#ffdad9",
+              "secondary": "#c8c6c6",
+              "surface-bright": "#393939",
+              "surface-container-lowest": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#004f4f",
+              "error": "#ffb4ab",
+              "surface-dim": "#131313",
+              "tertiary": "#78d6d5",
+              "on-secondary-container": "#b6b5b4",
+              "on-tertiary-fixed": "#002020",
+              "on-error-container": "#ffdad6",
+              "primary-container": "#dc143c",
+              "surface-container": "#1f2020",
+              "surface-container-high": "#2a2a2a",
+              "on-background": "#e5e2e1",
+              "tertiary-fixed-dim": "#78d6d5",
+              "on-secondary-fixed": "#1b1c1c",
+              "background": "#131313"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.grainy-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCTc65p3tTnPDzNvjiUCcev7x3nH4ZCqbZV_IxfbMqpJ_WLCXhI9dQZaF-NV26HPbrFwRuLvj9m31vj8Cx3CPpy6ZJ7W85MoTSEdIcvaREiJ4G-FMSc-FWIWZejPLFs_wI8Oz-q4YKylzXKUwgmnshMwECmJybVHqUAJxaOJhnRmbQoGAWjqqGErYd9e2vQDcPY1WVmi24sKlsubNTIAY1baOWw66KL1hAJtuOfOsw6WRip0sPKnT8iiMQFiglZmUNQLKd3K2OCQCg);
+    opacity: 0.03;
+    pointer-events: none
+    }
+.precision-gradient {
+    background: linear-gradient(135deg, #DC143C 0%, #920022 100%)
+    }</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- Top Navigation -->
+<nav class="fixed top-0 z-50 w-full bg-[#131313] dark:bg-[#131313] backdrop-blur-md bg-opacity-70">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-[#E5E2E1] font-['Space_Grotesk'] uppercase tracking-tighter">
+                KC Auto Repair Experts
+            </div>
+<div class="hidden md:flex gap-8 items-center font-['Space_Grotesk'] uppercase tracking-tighter">
+<a class="text-[#DC143C] font-bold border-b-2 border-[#DC143C] pb-1" href="#services">Services</a>
+<a class="text-[#E5E2E1] font-medium hover:text-[#DC143C] transition-colors" href="#process">How It Works</a>
+<a class="text-[#E5E2E1] font-medium hover:text-[#DC143C] transition-colors" href="#reviews">Reviews</a>
+<a class="text-[#E5E2E1] font-medium hover:text-[#DC143C] transition-colors" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="tel:+17146037650" class="bg-[#DC143C] text-white px-6 py-2 font-bold uppercase tracking-tighter hover:bg-[#920022] transition-all duration-300 scale-95 active:scale-90 flex items-center gap-2 no-underline">
+<span class="material-symbols-outlined text-sm">phone</span>
+                    Call Now
+                </a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Professional mechanic working on high-performance engine" class="w-full h-full object-cover grayscale brightness-50" data-alt="Mechanic working on high performance car engine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiKRFDmiaLKJ_BRyLCZKy5xrNkNzKEJxOxVsGD3mARffIiBS1GW-1YALJJ83FEpUbqD9or99uDOgyuN7Jp9ywwuZpmzZwSijF8SYAc262V8JI8qltyLeylcAi6_dBCf8p8CytovwWKf3cSvXsi2GxktR6PYhj15hDFCQJA9CXNQnsGS-Oaot1wEO8QfAU7w6-5KwBzfCAXmB6xNvt9pUBHIiufxOubk1Xam5p6YVryBVxMpqkPBEMWnKAIxneN19Y2OiAZzkIKJEM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+<div class="max-w-3xl space-y-6">
+<div class="inline-block bg-primary-container px-4 py-1 text-white font-bold uppercase tracking-widest text-xs">
+                    Anaheim's Premier Auto Shop
+                </div>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold leading-[0.9] tracking-tighter text-on-surface uppercase italic">
+                    30+ Years of Honest, <span class="text-primary-container">Expert Service</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light max-w-xl leading-relaxed">
+                    Precision engineering meets absolute integrity. We don't just fix cars; we restore confidence.
+                </p>
+<div class="pt-8">
+<a href="tel:+17146037650" class="precision-gradient text-white px-10 py-5 text-xl font-black uppercase tracking-tighter hover:tracking-widest transition-all duration-500 scale-100 active:scale-95 shadow-2xl inline-block no-underline">
+                        Call (714) 603-7650
+                    </a>
+</div>
+</div>
+</div>
+<div class="grainy-overlay absolute inset-0"></div>
+</header>
+<!-- Trust Bar -->
+<section class="bg-surface-container-low py-12 border-y border-outline-variant/10">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-weight="fill">verified</span>
+<div>
+<div class="font-headline font-bold text-lg leading-none uppercase italic">30+ Years</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Experience</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-weight="fill">engineering</span>
+<div>
+<div class="font-headline font-bold text-lg leading-none uppercase italic">ASE Certified</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Mechanic</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-weight="fill">language</span>
+<div>
+<div class="font-headline font-bold text-lg leading-none uppercase italic">Bilingual</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Service</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-primary-container text-4xl" data-weight="fill">directions_car</span>
+<div>
+<div class="font-headline font-bold text-lg leading-none uppercase italic">Foreign</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">&amp; Domestic</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section id="services" class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-4">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter italic">Machine-Grade <br/><span class="text-primary-container">Services</span></h2>
+<div class="h-1 w-24 bg-primary-container"></div>
+</div>
+<p class="max-w-md text-on-surface-variant font-medium">From minor maintenance to complete engine overhauls, we apply precision to every bolt.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0">
+<!-- Service Card 1 -->
+<div class="bg-surface-container-high p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">settings_input_component</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">Engine Rebuilds</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Complete block restoration and performance tuning for maximum longevity.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface-container-highest p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">settings_accessibility</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">Transmission</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Automatic and manual gearbox diagnostics and full system replacement.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container-high p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">eco</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">Smog Checks</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">State-certified emission testing and repair to keep you legal on the road.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface-container-highest p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">album</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">Brakes</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Precision rotor turning, pad replacement, and hydraulic system flushing.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-surface-container-high p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">ac_unit</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">A/C Repair</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Environmental-safe recharging and leak detection for optimal cooling.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-surface-container-highest p-10 border border-outline-variant/10 hover:bg-surface-bright transition-all duration-300 group cursor-pointer">
+<span class="material-symbols-outlined text-primary-container text-5xl mb-6 block group-hover:scale-110 transition-transform">query_stats</span>
+<h3 class="font-headline text-2xl font-bold uppercase mb-4 tracking-tight">Diagnostics</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Advanced computer scanning to pinpoint electrical and mechanical issues.</p>
+<div class="text-primary-container font-black text-xs uppercase tracking-widest flex items-center gap-2">
+                        View Spec <span class="material-symbols-outlined text-xs">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Anaheim Trusts Us (Oversized Quote Cards) -->
+<section id="reviews" class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter italic mb-16 text-center">Why Anaheim <span class="text-primary-container">Trusts Us</span></h2>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Quote Card 1 -->
+<div class="relative bg-surface p-12 shadow-2xl flex flex-col justify-between min-h-[500px] border-l-8 border-primary-container">
+<span class="material-symbols-outlined text-primary-container/20 text-9xl absolute top-4 right-4 rotate-12">format_quote</span>
+<div class="relative z-10">
+<p class="text-2xl font-headline font-medium leading-tight mb-12 italic">"Had a flat tire, came in at 8 a.m. No wait, no problem, easy fix. 20 bucks was the cost to take care of the flat. They fixed the tire so fast — 5 stars!"</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 bg-surface-container-highest border-2 border-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-4xl">person</span>
+</div>
+<div>
+<div class="font-headline font-bold uppercase tracking-tight">Verified Customer</div>
+<div class="text-primary-container text-xs font-black uppercase tracking-widest italic">Yelp Review</div>
+</div>
+</div>
+</div>
+<!-- Quote Card 2 -->
+<div class="relative bg-surface p-12 shadow-2xl flex flex-col justify-between min-h-[500px] border-l-8 border-primary-container">
+<span class="material-symbols-outlined text-primary-container/20 text-9xl absolute top-4 right-4 rotate-12">format_quote</span>
+<div class="relative z-10">
+<p class="text-2xl font-headline font-medium leading-tight mb-12 italic">"Was told by another mechanic it was time for a new engine — $4,500. Fidel fixed it. Asked him to rotate tires and change oil too. Muchas gracias, Fidel!"</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 bg-surface-container-highest border-2 border-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-4xl">person</span>
+</div>
+<div>
+<div class="font-headline font-bold uppercase tracking-tight">Verified Customer</div>
+<div class="text-primary-container text-xs font-black uppercase tracking-widest italic">Yelp Review</div>
+</div>
+</div>
+</div>
+<!-- Quote Card 3 -->
+<div class="relative bg-surface p-12 shadow-2xl flex flex-col justify-between min-h-[500px] border-l-8 border-primary-container">
+<span class="material-symbols-outlined text-primary-container/20 text-9xl absolute top-4 right-4 rotate-12">format_quote</span>
+<div class="relative z-10">
+<p class="text-2xl font-headline font-medium leading-tight mb-12 italic">"Fidel always takes the time to explain in plain detail what the problem is and what is needed to fix it. I've been taking my vehicles here for over 5 years. Highly recommend!"</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-20 h-20 bg-surface-container-highest border-2 border-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-4xl">person</span>
+</div>
+<div>
+<div class="font-headline font-bold uppercase tracking-tight">Verified Customer</div>
+<div class="text-primary-container text-xs font-black uppercase tracking-widest italic">Yelp Review</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section id="process" class="py-24 bg-surface border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-headline text-5xl font-black uppercase tracking-tighter italic mb-20 text-center">The <span class="text-primary-container">Process</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-outline-variant/20">
+<div class="p-16 text-center space-y-6 border-b md:border-b-0 md:border-r border-outline-variant/20 group hover:bg-surface-container-low transition-colors">
+<div class="text-6xl font-headline font-black text-outline-variant/30 group-hover:text-primary-container transition-colors">01</div>
+<h3 class="text-3xl font-headline font-bold uppercase tracking-tight">Call or Stop By</h3>
+<p class="text-on-surface-variant">Visit our Anaheim shop or call us to describe your vehicle's symptoms.</p>
+</div>
+<div class="p-16 text-center space-y-6 border-b md:border-b-0 md:border-r border-outline-variant/20 group hover:bg-surface-container-low transition-colors">
+<div class="text-6xl font-headline font-black text-outline-variant/30 group-hover:text-primary-container transition-colors">02</div>
+<h3 class="text-3xl font-headline font-bold uppercase tracking-tight">Expert Diagnosis</h3>
+<p class="text-on-surface-variant">Fidel performs a thorough inspection using advanced computer diagnostics.</p>
+</div>
+<div class="p-16 text-center space-y-6 group hover:bg-surface-container-low transition-colors">
+<div class="text-6xl font-headline font-black text-outline-variant/30 group-hover:text-primary-container transition-colors">03</div>
+<h3 class="text-3xl font-headline font-bold uppercase tracking-tight">Drive Away Happy</h3>
+<p class="text-on-surface-variant">We execute precision repairs and get you back on the road safely.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Map/CTA Section -->
+<section id="contact" class="relative h-[400px]">
+<div class="absolute inset-0">
+<img alt="Map location overview" class="w-full h-full object-cover brightness-[0.2]" data-alt="Abstract dark city map overhead view" data-location="Anaheim, California" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJnV2H36LA34L9FaVEb-z0FhGPQ8aaL8ZW4ZJOTYuepjn7UtHNwT1Hc5WnMbRs_wh6yiwhH2r0qkHGpkbanNkOSiE9K73Q0eF-4hrMgCqMER3WFrM-sjTsd8YTOqL5rPg_Lhi2P_hIZvtXXIdZqG6qo8Io0LP461BAavKMccEJY6VR-JHin-_QFgV5JvOwagZ9WcUqYnhX649_PrpfXzIMpvl5TfkYvs_bUsNHBaHLPj4LRP_-qZnkAYIfpI6OpIo_-Y9Cyy4NiZM"/>
+<div class="absolute inset-0 bg-primary-container/10"></div>
+</div>
+<div class="relative z-10 flex items-center justify-center h-full px-6 text-center">
+<div class="space-y-8">
+<h2 class="font-headline text-5xl md:text-7xl font-black uppercase italic tracking-tighter text-on-surface">Ready to <span class="text-primary-container">Ignite?</span></h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a href="tel:+17146037650" class="bg-[#DC143C] text-white px-12 py-5 text-xl font-black uppercase tracking-tighter hover:bg-[#920022] transition-all flex items-center gap-3 no-underline">
+<span class="material-symbols-outlined">phone_in_talk</span>
+                        (714) 603-7650
+                    </a>
+<a href="https://www.google.com/maps/search/930+N+Anaheim+Blvd+Anaheim+CA+92805" target="_blank" rel="noopener" class="bg-white text-surface px-12 py-5 text-xl font-black uppercase tracking-tighter hover:bg-on-surface-variant transition-all no-underline">
+                        Get Directions
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#0E0E0E] dark:bg-[#0E0E0E]">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 w-full px-8 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-xl font-black text-[#E5E2E1] mb-4 font-headline uppercase tracking-tighter">
+                    KC Auto Repair Experts
+                </div>
+<p class="text-[#E5E2E1]/60 font-['Inter'] text-sm tracking-wide leading-relaxed max-w-xs">
+                    Anaheim's trusted auto repair shop. Fidel brings 30+ years of mechanic experience. Honest pricing, expert results.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#DC143C] font-headline font-bold uppercase tracking-widest text-xs">Locate Us</h4>
+<ul class="space-y-2 text-[#E5E2E1]/60 font-['Inter'] text-sm tracking-wide">
+<li class="flex items-center gap-2 hover:text-[#DC143C] transition-colors cursor-default">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                        930 N Anaheim Blvd, Anaheim, CA 92805
+                    </li>
+<li class="flex items-center gap-2 hover:text-[#DC143C] transition-colors cursor-default">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                        Mon-Sat 8am-6pm
+                    </li>
+<li class="flex items-center gap-2 hover:text-[#DC143C] transition-colors">
+<span class="material-symbols-outlined text-sm">phone</span>
+<a href="tel:+17146037650" class="hover:text-[#DC143C] transition-colors">(714) 603-7650</a>
+                    </li>
+<li class="flex items-center gap-2 hover:text-[#DC143C] transition-colors">
+<span class="material-symbols-outlined text-sm">mail</span>
+<a href="mailto:kcautorepairexperts@gmail.com" class="hover:text-[#DC143C] transition-colors">kcautorepairexperts@gmail.com</a>
+                    </li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#DC143C] font-headline font-bold uppercase tracking-widest text-xs">Credentials</h4>
+<ul class="space-y-2 text-[#E5E2E1]/60 font-['Inter'] text-sm tracking-wide">
+<li class="hover:text-[#DC143C] transition-colors cursor-pointer">ASE Certified</li>
+<li class="hover:text-[#DC143C] transition-colors cursor-pointer">30+ Years Experience</li>
+<li class="hover:text-[#DC143C] transition-colors cursor-pointer">English &amp; Spanish</li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-[#E5E2E1]/60 font-['Inter'] text-sm tracking-wide">
+                © 2026 KC Auto Repair Experts. All rights reserved.
+            </div>
+<div class="text-[#E5E2E1]/40 text-xs">
+                Powered by <a href="https://etitechnology.com" target="_blank" rel="noopener" class="text-[#E5E2E1]/60 hover:text-primary-container transition-colors">ETI Technology</a>
+            </div>
+</div>
+</footer>
+</body></html>
